@@ -516,9 +516,9 @@
   integrity sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==
 
 "@mantine/core@^9.0.0":
-  version "9.8.2"
-  resolved "https://registry.yarnpkg.com/@mantine/core/-/core-9.8.2.tgz#7fa6b8ebf4e544009c4ea78c8f3ceba693d89f65"
-  integrity sha512-PEBlIr5A80Indc8mIp+JcMzmmtv2YioubzXsLossk4cDhgm3YX2DBFQi/hQknmOaU6wt9h8l4T8s4gh6WPM21Q==
+  version "9.8.3"
+  resolved "https://registry.yarnpkg.com/@mantine/core/-/core-9.8.3.tgz#55bc1b8945ef5e5ecc6a84c77c29e9344a5c76cc"
+  integrity sha512-Ec+PLOh7tk+CRAAgCpgy8Ut31keF4+IIVsZxd4DeP7xJ7PYmI7l+Ct757RkuM+lcmigT3Q0QHSc1Wwsfqz7rxA==
   dependencies:
     "@floating-ui/react" "^0.27.20"
     clsx "^2.1.1"
@@ -527,36 +527,36 @@
     type-fest "^5.10.0"
 
 "@mantine/form@^9.0.0":
-  version "9.8.2"
-  resolved "https://registry.yarnpkg.com/@mantine/form/-/form-9.8.2.tgz#c5de42e6780c03cb7839b4a3f90bf0cd907771c8"
-  integrity sha512-+wMxQ5NwSUt/WTc5dNI1J/c9WIF3jGRv8yu9SpzVFscmFGMAXhoquaHIOGM4gnF8JpM4bMQ5KukH45T+o9o6mA==
+  version "9.8.3"
+  resolved "https://registry.yarnpkg.com/@mantine/form/-/form-9.8.3.tgz#ebc99ce76d1458d7ff9e1b147138bc65f5aff1ea"
+  integrity sha512-p6T0dKNiD82X2U3rllxYTC6SbRbsLyazWr2xgzVoTSLkKnYL07U+EiPulyK6r+SrkgWZ2WB9j/wBF9DCP3BrQQ==
   dependencies:
     "@standard-schema/spec" "^1.1.0"
     fast-deep-equal "^3.1.3"
     klona "^2.0.6"
 
 "@mantine/hooks@^9.0.0":
-  version "9.8.2"
-  resolved "https://registry.yarnpkg.com/@mantine/hooks/-/hooks-9.8.2.tgz#af5ef6de9ccbb302b5ee40b1553cec455b9b8006"
-  integrity sha512-BZa+6fLEvAxaos2qInPZfNzq0k1WSIIkHA3CdD4quozJhmp7Kt1KE05YAkVPNrPisCx3c5YgmkRqtu9NcRegCw==
+  version "9.8.3"
+  resolved "https://registry.yarnpkg.com/@mantine/hooks/-/hooks-9.8.3.tgz#b369a2d3f0faad20052f2e4df6c4a58b61a88563"
+  integrity sha512-TZR/muFZvFXBp7H0DKUfYTKitDuiCHdkafuOdO5foor9na6y80ENl426Ow2Dy/sMVwAmCUVWUmcr3gVBaLpUjQ==
 
 "@mantine/modals@^9.0.0":
-  version "9.8.2"
-  resolved "https://registry.yarnpkg.com/@mantine/modals/-/modals-9.8.2.tgz#e573c91745e91f9331d86ecad8387da745f388c3"
-  integrity sha512-AhtYsYoVi8Yv18zt2UQrxWrrd2OtN0HWjor+eG+1lttPzD1mG4PBiO6vpOlXuN/nMGflIVbdlOwe3rNbKi97kw==
+  version "9.8.3"
+  resolved "https://registry.yarnpkg.com/@mantine/modals/-/modals-9.8.3.tgz#86e793edd48da22068ea366d3233a5dae13a6d66"
+  integrity sha512-gSNFlkxIgRGtfkXi+cwDMY2LGhphX/zBiajB/obWUY/aNJhraftWoura/x+CkP6tYFUnTKEkqwP5oGJNZe7zyg==
 
 "@mantine/notifications@^9.0.0":
-  version "9.8.2"
-  resolved "https://registry.yarnpkg.com/@mantine/notifications/-/notifications-9.8.2.tgz#fb1c55ab8551a6bb3417cf2e46a5fe9fe5d96389"
-  integrity sha512-kKhT1jEl6sadOvB7efMJZuWfSRiyCDrAzWw0u4oaCKfOlAgrSo8wooIQ9gIgWct6jejdzIUK8ovBOVeLLx/dnA==
+  version "9.8.3"
+  resolved "https://registry.yarnpkg.com/@mantine/notifications/-/notifications-9.8.3.tgz#1179bb8dc2c62e2bef4f02d15f3927983797de10"
+  integrity sha512-cabK6mieshOUke7d0PVLyRuMwaTRe3flGs9RtKxjK0uy/umZPHLUcmx/9eMOKz0B4QBJLMWlQGevNsi7vt74zg==
   dependencies:
-    "@mantine/store" "9.8.2"
+    "@mantine/store" "9.8.3"
     react-transition-group "4.4.5"
 
-"@mantine/store@9.8.2":
-  version "9.8.2"
-  resolved "https://registry.yarnpkg.com/@mantine/store/-/store-9.8.2.tgz#10c3f7680ed0f30d6ce5f5a5be0fa916b58dbfff"
-  integrity sha512-22kVzhs231cpcXdsKcQlRrmpzkbEMdJ7C+YKOVUBk5sUiP6bSAu4XY4Avj23Yjxy949G7Y4X4eAVSzjPgSUURA==
+"@mantine/store@9.8.3":
+  version "9.8.3"
+  resolved "https://registry.yarnpkg.com/@mantine/store/-/store-9.8.3.tgz#6d6ad4c00f9e28c8e7342be4ca4f9df09dc4d18d"
+  integrity sha512-taADlYjOQ2B+dEWB2HxJMomAn+SIDJJN+w/D5evWhz3KynYw9Xi5ehzj1BUcLuiLjNYR1PxITiKxR7NUMfP5Gw==
 
 "@oxc-project/types@0.160.0", "@oxc-project/types@=0.160.0":
   version "0.160.0"
