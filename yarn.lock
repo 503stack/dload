@@ -2607,9 +2607,9 @@ ignore@^7.0.5:
   integrity sha512-wCBiZ77u1tuWde6G/nfOtLaCTYcFDU5yCzARzK10y+rLhzYoL7a7yEemcopcc2Mzow7gZOIjnV2ym1NYmdiJOQ==
 
 immer@^11.0.0:
-  version "11.2.14"
-  resolved "https://registry.yarnpkg.com/immer/-/immer-11.2.14.tgz#4b93be37dc879e59c1cb274a701b2cf2ebc31491"
-  integrity sha512-Xujh/D+NWN1mM/eJb30ASOOTrI74DA6BV+SdkvfeIvHt8Pk70h0lP5l4LRIvBcEujxbw7LbVTFvcxgGg6pgvKA==
+  version "11.2.15"
+  resolved "https://registry.yarnpkg.com/immer/-/immer-11.2.15.tgz#2a4b5be54ff9496c35b46b74be54da872772a5f7"
+  integrity sha512-KbRz5Jw/RH4d3OYZrRLqoSLS6E7/8HP2MN31oxO9ZnLaWgEEHIyR7cByB+JbfTCrir4m3CYsP079x5FVYMN7ug==
 
 imurmurhash@^0.1.4:
   version "0.1.4"
