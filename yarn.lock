@@ -2033,9 +2033,9 @@ eslint-config-prettier@^10.0.0:
   integrity sha512-eJ3JpQvSw06A4l9S+W+XrOV7ZvDRACHJHibU232CvdU++1dZ5LlbSwi6zbsajrloLpF8TX4uxCTIskIRVeKClQ==
 
 eslint-plugin-jest-dom@^5.0.0:
-  version "5.12.8"
-  resolved "https://registry.yarnpkg.com/eslint-plugin-jest-dom/-/eslint-plugin-jest-dom-5.12.8.tgz#cf8e13e7e040c8eccce8010642c0baebcc561b88"
-  integrity sha512-hitHg83HSI4Xz//y70QLGEG3SHxtauGqSnOww1CzY9Wwf7ZvbdcYz2bfoeQIgQ3ID9StWiqgrCz9fjDtPZ/E2w==
+  version "5.12.10"
+  resolved "https://registry.yarnpkg.com/eslint-plugin-jest-dom/-/eslint-plugin-jest-dom-5.12.10.tgz#43283806ea484aa254c970c1fb2f089226ed23ca"
+  integrity sha512-KatnDu22/e+CtmfauPH2nhBp4+1XoQTns4bp3+ngxftogpY1J4Mlu1wqQj+9Ro//tnT5Lwc6ajl//MeiYzXbcA==
   dependencies:
     requireindex "^1.2.0"
 
